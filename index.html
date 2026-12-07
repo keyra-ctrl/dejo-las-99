@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#eaf3f8">
+<title>Dejó las 99 por mí | Una invitación a conocer a Jesús</title>
+<style>
+:root{
+ --blue:#dcecf5;--blue-deep:#789bb0;--yellow:#fff0bd;--pink:#f8dfe5;
+ --cream:#fffdf8;--ink:#455766;--muted:#71818b;--white:#fff;
+ --line:#e7edf0;--rose:#d99daa;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.75}
+.hero{min-height:88vh;display:grid;place-items:center;text-align:center;padding:4.5rem 1.3rem 5rem;position:relative;overflow:hidden;
+ background:radial-gradient(ellipse at 50% 20%,#fff8df 0%,transparent 48%),linear-gradient(145deg,#e4f0f7,#f9e8ec 75%,#fff3d4)}
+.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;background:#fff9;filter:blur(1px)}
+.hero:before{width:240px;height:240px;left:-95px;top:12%}
+.hero:after{width:300px;height:300px;right:-140px;bottom:4%}
+.hero-inner{position:relative;z-index:1;max-width:850px}
+.kicker{font:700 .72rem Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#7896a8}
+h1{font-size:clamp(3.1rem,9vw,6.5rem);line-height:.98;font-weight:400;margin:1rem auto;color:#536b7b}
+h1 em{color:#c98798;font-style:italic}
+.hero p{max-width:620px;color:#667985;font-size:1.12rem;margin:1.5rem auto 2rem}
+.sheep{font-family:Arial,sans-serif;font-size:clamp(2.4rem,7vw,4.2rem);letter-spacing:.2rem;filter:drop-shadow(0 4px 3px #8da8b522)}
+.btn{display:inline-block;padding:.82rem 1.35rem;border:1px solid #9bb7c7;border-radius:99px;text-decoration:none;color:#536b7b;background:#ffffffa8;font:700 .85rem Arial,sans-serif;letter-spacing:.04em}
+.btn:hover{background:#dcecf5}
+main{max-width:900px;margin:auto;padding:1rem 1.25rem 4rem}
+.intro{text-align:center;padding:4rem 0 2.2rem}
+h2{font-size:clamp(2rem,5vw,3rem);font-weight:400;line-height:1.15;color:#536b7b}
+.intro p,.closing p{color:var(--muted);max-width:680px;margin:1rem auto}
+.verse{padding:1.8rem 1.5rem;margin:1.2rem 0;border:1px solid var(--line);border-radius:20px;display:grid;grid-template-columns:64px 1fr;gap:1rem;background:#fff}
+.verse:nth-child(2){background:#f3f8fb}
+.verse:nth-child(3){background:#fff8e7}
+.verse:nth-child(4){background:#fff4f6}
+.num{font-size:2rem;color:#91afc1;font-style:italic}
+.verse h3{font-size:1.5rem;font-weight:400;margin:0 0 .4rem;color:#536b7b}
+.ref{font:700 .73rem Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#bd8795}
+.quote{font-size:1.12rem;color:#596c77;margin:.8rem 0}
+.note{color:var(--muted);font-size:.95rem;margin:0}
+.shepherd{margin:3rem 0;padding:clamp(1.6rem,5vw,3.5rem);text-align:center;background:linear-gradient(135deg,#e7f1f7,#fff0f2 58%,#fff5d9);border:1px solid #e6e9e7;border-radius:26px}
+.shepherd .big{font-size:clamp(2.2rem,7vw,4rem);line-height:1.1;color:#bd8795;font-style:italic;margin:.7rem 0}
+.shepherd p{max-width:690px;margin:1rem auto;color:#647783}
+.closing{text-align:center;padding:3rem 0}
+.closing h2{color:#bd8795}
+.prayer{font-style:italic;color:#5c6f7a;font-size:1.1rem;border-left:3px solid #e6bdca;padding:1rem 1.2rem;text-align:left;max-width:680px;margin:2rem auto;background:#fff5f6;border-radius:0 14px 14px 0}
+footer{text-align:center;padding:2rem 1rem;color:#82919a;font: .8rem Arial,sans-serif;border-top:1px solid var(--line);background:#f7fafb}
+.small{font-size:.85rem;color:#7c8b94}
+.qrbox{margin:2rem auto 0;max-width:540px;padding:1.5rem;border:1px solid #e5e9e9;border-radius:20px;text-align:center;background:#fff}
+.qrbox input{width:100%;padding:.8rem;border-radius:9px;border:1px solid #d9e1e5;margin:.5rem 0;background:#fff;color:#455766}
+.qrbox button{padding:.75rem 1rem;border:0;border-radius:99px;background:#f3dce3;color:#536b7b;font-weight:bold;cursor:pointer}
+#qrcode{margin:1rem auto;display:flex;justify-content:center;background:#fff;padding:12px;width:max-content;min-height:10px}
+@media(max-width:560px){.verse{grid-template-columns:38px 1fr;padding:1.3rem 1rem;gap:.5rem}.num{font-size:1.5rem}}
+</style>
+</head>
+<body>
+<header class="hero">
+ <div class="hero-inner">
+  <div class="sheep" aria-hidden="true">🐑 ✿ 🐑</div>
+  <div class="kicker">Una historia de amor y redención</div>
+  <h1>Dejó las <em>99</em><br>por mí.</h1>
+  <p>No eres un número entre muchos. Jesús conoce tu nombre, ve tu corazón y su amor te invita a volver a casa.</p>
+  <a class="btn" href="#versiculos">Leer y descubrir</a>
+  <div class="sheep" aria-hidden="true" style="margin-top:2.3rem">☁️　🐑　☁️</div>
+ </div>
+</header>
+<main>
+ <section class="intro">
+  <div class="kicker">El precio ya fue pagado</div>
+  <h2>La salvación es un regalo de gracia.</h2>
+  <p>No podíamos comprarla ni ganarla por nuestros propios méritos. Jesús entregó su vida por amor y abrió el camino para reconciliarnos con Dios.</p>
+  <div class="sheep" aria-hidden="true">🐑</div>
+ </section>
+ <section id="versiculos" aria-label="Versículos bíblicos">
+  <article class="verse"><div class="num">01</div><div>
+   <div class="ref">1 Pedro 2:24</div><h3>Él llevó nuestros pecados</h3>
+   <p class="quote">«Quien llevó él mismo nuestros pecados en su cuerpo sobre el madero, para que nosotros, estando muertos a los pecados, vivamos a la justicia; y por cuya herida fuisteis sanados».</p>
+   <p class="note">En la cruz, Jesús tomó sobre sí lo que nos separaba de Dios.</p>
+  </div></article>
+  <article class="verse"><div class="num">02</div><div>
+   <div class="ref">Isaías 53:5</div><h3>Herido por amor</h3>
+   <p class="quote">«Mas él herido fue por nuestras rebeliones, molido por nuestros pecados; el castigo de nuestra paz fue sobre él, y por su llaga fuimos nosotros curados».</p>
+   <p class="note">Su sacrificio fue una entrega de amor.</p>
+  </div></article>
+  <article class="verse"><div class="num">03</div><div>
+   <div class="ref">Efesios 1:7</div><h3>En Él tenemos redención</h3>
+   <p class="quote">«En quien tenemos redención por su sangre, el perdón de pecados según las riquezas de su gracia».</p>
+   <p class="note">El perdón no se compra. Lo recibimos por la gracia de Dios.</p>
+  </div></article>
+ </section>
+ <section class="shepherd">
+  <div class="sheep" aria-hidden="true">🐑　🌷　🐑</div>
+  <div class="kicker">La parábola de la oveja perdida</div>
+  <div class="big">«Dejó las 99<br>y fue por la que faltaba»</div>
+  <div class="ref">Lucas 15:4–7</div>
+  <p>Jesús contó la historia de un pastor que, al perder una de sus cien ovejas, fue a buscarla hasta encontrarla. Y al hallarla, se alegró y la llevó de vuelta sobre sus hombros.</p>
+  <p>Esta parábola nos muestra el corazón de Dios: Él se alegra cuando quien estaba perdido vuelve a Él. No habla de que no amara a las 99, sino del valor que tiene cada persona para el Pastor.</p>
+  <div class="sheep" aria-hidden="true">☁️　🐑　☁️</div>
+ </section>
+ <section class="closing">
+  <div class="kicker">Una verdad para llevar contigo</div>
+  <h2>Tu historia no termina en lo que hiciste.</h2>
+  <p>La cruz nos recuerda cuánto nos amó Jesús. No tienes que fingir que todo está bien para acercarte a Él. Puedes venir con tus preguntas, tus cargas y tu corazón tal como está.</p>
+  <div class="prayer">«Jesús, gracias por amarme y entregar tu vida por mí. Gracias porque en ti encuentro perdón, gracia y una nueva oportunidad. Ayúdame a conocerte y a caminar contigo. Amén».</div>
+  <p><strong>El precio fue pagado. La invitación sigue abierta.</strong></p>
+  <div class="sheep" aria-hidden="true">🐑 ♡ 🐑</div>
+ </section>
+ <section class="qrbox">
+  <div class="kicker">Comparte esta página</div><h3>Genera el código QR</h3>
+  <p class="small">Primero publica esta página en internet. Después pega aquí su enlace público para crear un QR que los jóvenes puedan escanear.</p>
+  <label for="pageurl" class="small">Enlace público de tu página</label>
+  <input id="pageurl" type="url" placeholder="https://tu-enlace-publico.com">
+  <button type="button" onclick="makeQR()">Crear código QR</button>
+  <div id="qrcode" aria-live="polite"></div><p class="small" id="qrstatus">El QR aparecerá aquí cuando ingreses el enlace.</p>
+ </section>
+</main>
+<footer>Hecho para compartir el mensaje de Jesús · «Porque el Hijo del Hombre vino a buscar y a salvar lo que se había perdido» — Lucas 19:10</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+function makeQR(){
+ const value=document.getElementById('pageurl').value.trim(),box=document.getElementById('qrcode'),status=document.getElementById('qrstatus');
+ box.innerHTML='';
+ if(!/^https?:\/\/.+/i.test(value)){status.textContent='Pega un enlace público válido que comience con https://';return;}
+ if(typeof QRCode==='undefined'){status.textContent='No se pudo cargar el generador. Comprueba tu conexión e inténtalo de nuevo.';return;}
+ new QRCode(box,{text:value,width:220,height:220,colorDark:'#455766',colorLight:'#ffffff',correctLevel:QRCode.CorrectLevel.H});
+ status.textContent='¡Listo! Escanea el código para comprobar que abre tu página antes de imprimirlo.';
+}
+</script>
+</body></html>
